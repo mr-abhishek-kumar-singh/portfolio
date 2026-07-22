@@ -1,4 +1,3 @@
-
 ## About Me
 
 I'm a cybersecurity professional and automation engineer with a strong background in penetration testing, security automation, AI & LLM security, mobile app security, and cloud security. With hands-on experience in ethical hacking, network security, AI & LLM security assessment, and automation, I am passionate about securing digital assets and streamlining security processes through scripting and automation.  
@@ -12,7 +11,7 @@ I'm a cybersecurity professional and automation engineer with a strong backgroun
 - **Cloud Security**: AWS, GCP & Azure security analysis, DevOps security practices
 - **Networking**: Network security analysis, Firewall configurations, Packet analysis, Network forensics
 - **Programming**: Python, Bash scripting, PowerShell
-- **Tools & Technologies**: Burp Suite, Metasploit, Nmap, BloodHound, Wireshark, GoBuster, SMBMap, WPScan, Impacket, Scapy  
+- **Tools & Technologies**: Burp Suite, Metasploit, Nmap, BloodHound, Wireshark, GoBuster, SMBMap, WPScan, Impacket, Scapy, sqlmap, Hydra, Hashcat 
 
 ---
 
@@ -94,7 +93,9 @@ While certifications, for some people, are just a piece of paper that proves tha
 - [Website](https://mr-abhishek-kumar-singh.github.io/portfolio/)
 
 ---
+
 #### On that note, I thank you for visitng my portfolio. Happy hacking!
+
 ---
 
 
