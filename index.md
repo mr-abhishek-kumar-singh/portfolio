@@ -76,7 +76,7 @@ While certifications, for some people, are just a piece of paper that proves tha
  
 - ### **AI & LLM Security**
 
-  - AI & LLM Hacking Certification by TCM Security
+  - AI & LLM Hacking 101 & 201
 
 - ### **Scripting & Application Security**:
 
