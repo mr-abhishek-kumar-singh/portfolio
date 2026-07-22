@@ -1,7 +1,7 @@
 
 ## About Me
 
-I am a cybersecurity professional and automation engineer with a strong background in penetration testing, security automation, AI & LLM security, and cloud security. With hands-on experience in ethical hacking, network security, AI & LLM security assessment, and automation, I am passionate about securing digital assets and streamlining security processes through scripting and automation.  
+I'm a cybersecurity professional and automation engineer with a strong background in penetration testing, security automation, AI & LLM security, mobile app security, and cloud security. With hands-on experience in ethical hacking, network security, AI & LLM security assessment, and automation, I am passionate about securing digital assets and streamlining security processes through scripting and automation.  
 
 ---
 
@@ -19,10 +19,10 @@ I am a cybersecurity professional and automation engineer with a strong backgrou
 
 ## Accomplishments
 
-- Successfully performed penetration testing on various services at **SRM Delhi**, **Glida**, **Radius**, and **Ez-Swype**.
-- Developed security assessment methodologies for organizations to enhance their security posture.
-- Currently building a **security assessment tool** to identify website vulnerabilities.
-- Completed multiple security certifications to solidify expertise in ethical hacking and automation.  
+- Successfully performed penetration testing for **10+ clients**.
+- Currently performing security analysis for the current organization ranging from web apps, mobile apps, cloud apps, APIs,  AI apps, **enhancing the current security posture**.
+- Built **security assessment tool** to further solidify the learned concepts and their implementations.
+- Completed multiple **security certifications** to establish credibility & expertise in ethical hacking and automation.  
 
 ---
 
