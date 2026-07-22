@@ -39,7 +39,7 @@
 
 ## About Me
 
-I am a cybersecurity professional and automation engineer with a strong background in penetration testing, security automation, and cloud security. With hands-on experience in ethical hacking, network security, and automation, I am passionate about securing digital assets and streamlining security processes through scripting and automation.  
+I am a cybersecurity professional and automation engineer with a strong background in penetration testing, security automation, AI & LLM security, and cloud security. With hands-on experience in ethical hacking, network security, AI & LLM security assessment, and automation, I am passionate about securing digital assets and streamlining security processes through scripting and automation.  
 
 ---
 
@@ -72,14 +72,18 @@ While certifications, for some people, are just a piece of paper that proves tha
   
   - CEHv12 & CEH Practical
   - eJPTv2 by INE Security
-  - OSCP *(Soon...)*  
+  - OSCP *(Soon...)*
+ 
+- ### **AI & LLM Security**
+
+  - AI & LLM Hacking Certification by TCM Security
 
 - ### **Scripting & Application Security**:
 
   - Practical Ethical Hacking (PEH)
   - Mobile Application Penetration Tester (MAPT)
   - Practical Bug Bounty Hunter
-  - Programming with AI - Mini Course
+  - Programming with AI
   - Linux 100 & 101
   - Python 101 & 201
   - Programming 100  
@@ -97,25 +101,27 @@ While certifications, for some people, are just a piece of paper that proves tha
 
 ## Projects
 
+- [LLM-Red-Teaming](https://github.com/mr-abhishek-kumar-singh/LLM-Prompt-Injection): Automated Red Team Testing for LLM Vulnerabilities (like Prompt Injections, etc) using Nvidia Garak.
 - [Recon-Sub](https://github.com/mr-abhishek-kumar-singh/recon-sub): Automated subdomain enumeration tool for reconnaissance.
+- [MantraCrawler](https://github.com/mr-abhishek-kumar-singh/MantraCrawler/): A web crawling tool used for initial application crawling.
+- [Sentinel Scanner](https://github.com/mr-abhishek-kumar-singh/sentinel-scanner/): A scanner made in python to carry out security testing operations.
 - [SSL Certificate Checker](https://github.com/mr-abhishek-kumar-singh/ssl-certificate-checker): A Python tool to check SSL certificate validity and expiration.
 - [Scapy Port Enum](https://github.com/mr-abhishek-kumar-singh/scapy-port-enum): A network enumeration tool using Scapy for scanning open ports.
 - [CSRF Token Bypass Script](https://github.com/mr-abhishek-kumar-singh/csrf-token-bypass-script): A Python script to test CSRF token vulnerabilities in web applications.
 - [Web Login BF](https://github.com/mr-abhishek-kumar-singh/web-login-bf): A brute force tool to test login authentication security on web applications.
 - [SHA256 Crack](https://github.com/mr-abhishek-kumar-singh/sha256-crack): A Python-based SHA256 hash cracker for security testing.
-- MantraCrawler: _Coming soon..._  
 
 ---
 
 ## Interests
 
 - Ethical hacking and red teaming methodologies
+- AI & LLM security assessment
 - Security automation and AI-driven security solutions
 - Open-source contributions in cybersecurity and automation
-- Financial investment strategies and wealth management
-- Gaming and content creation
+- Gaming, sports and content creation
 - Book reading  
-- Music (Yes, I've been playing guitar lately)
+- Music (Yes, I play guitar)
 
 ---
 
