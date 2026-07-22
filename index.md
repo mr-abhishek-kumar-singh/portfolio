@@ -1,5 +1,5 @@
 <style>
-  * {
+   {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -36,7 +36,7 @@
 </style>
 
 <div id="matrix-terminal"></div>
-<div id="portfolio"></div>
+<div id="portfolio">
 
 ## About Me
 
@@ -136,6 +136,7 @@ While certifications, for some people, are just a piece of paper that proves tha
 ---
 #### On that note, I thank you for visitng my portfolio. Happy hacking!
 ---
+</div>
 
 <script>
 fetch("https://ipapi.co/json/")
