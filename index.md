@@ -35,6 +35,7 @@
   }
 </style>
 
+<div id="matrix-terminal"></div>
 <div id="portfolio"></div>
 
 ## About Me
