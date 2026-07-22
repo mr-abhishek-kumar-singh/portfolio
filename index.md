@@ -145,12 +145,12 @@ fetch("https://ipapi.co/json/")
     const ip = data.ip;
 
     const lines = [
-      "[!] Confirming IP Address Details:",
+      "[!] Confirming Identity:",
       `    - Origin: ${location}`,
       `    - IP fingerprint: ${ip}`,
       `    - Device: ${browser}`,
       "",
-     "[!] Identity confirmed.",
+      "[!] Identity confirmed.",
       "Initializing website...",
     ];
 
