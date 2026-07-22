@@ -9,17 +9,16 @@ I'm a cybersecurity professional and automation engineer with a strong backgroun
 
 - **Penetration Testing**: Web applications, APIs, Mobile apps, Network infrastructure
 - **Security Automation**: Custom security tools, Python scripting, Automation frameworks
-- **Cloud Security**: Google Cloud security, DevOps security practices
-- **Networking**: CCNA concepts, Network analysis, Firewall configurations
+- **Cloud Security**: AWS, GCP & Azure security analysis, DevOps security practices
+- **Networking**: Network security analysis, Firewall configurations, Packet analysis, Network forensics
 - **Programming**: Python, Bash scripting, PowerShell
-- **Operating Systems**: Linux (RedHat, Debian-based), Windows security configurations
-- **Tools & Technologies**: Scapy, Burp Suite, Metasploit, Nmap, BloodHound, Wireshark, GoBuster, SMBMap, WPScan  
+- **Tools & Technologies**: Burp Suite, Metasploit, Nmap, BloodHound, Wireshark, GoBuster, SMBMap, WPScan, Impacket, Scapy  
 
 ---
 
 ## Accomplishments
 
-- Successfully performed penetration testing for **10+ clients**.
+- Successfully performed penetration testing for **10+ clients** with different backgrounds including, but not limited to **EV Industry**, **FinTech**, **EdTech**, **Cloud Provider** etc.
 - Currently performing security analysis for the current organization ranging from web apps, mobile apps, cloud apps, APIs,  AI apps, **enhancing the current security posture**.
 - Built **security assessment tool** to further solidify the learned concepts and their implementations.
 - Completed multiple **security certifications** to establish credibility & expertise in ethical hacking and automation.  
