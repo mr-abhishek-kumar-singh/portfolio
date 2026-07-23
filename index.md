@@ -15,15 +15,6 @@ I'm a cybersecurity professional and automation engineer with a strong backgroun
 
 ---
 
-## Accomplishments
-
-- Successfully performed penetration testing for **10+ clients** with different backgrounds including, but not limited to **EV Industry**, **FinTech**, **EdTech**, **Cloud Provider** etc.
-- Currently performing security analysis for the current organization ranging from web apps, mobile apps, cloud apps, APIs,  AI apps, **enhancing the current security posture**.
-- Built **security assessment tools** to further solidify the learned concepts and their implementations.
-- Completed multiple **security certifications** to showcase y current skillset.  
-
----
-
 ## Certifications
 
 While certifications, for some people, are just a piece of paper that proves that you can type some stuff into the computer and click some buttons, but they also play a crucial role in determining what and when to click. So here are some of my button clicks that taught me highly valuable information regarding how to hack various things:  
@@ -70,18 +61,6 @@ While certifications, for some people, are just a piece of paper that proves tha
 - [CSRF Token Bypass Script](https://github.com/mr-abhishek-kumar-singh/csrf-token-bypass-script): A Python script to test CSRF token vulnerabilities in web applications.
 - [Web Login BF](https://github.com/mr-abhishek-kumar-singh/web-login-bf): A brute force tool to test login authentication security on web applications.
 - [SHA256 Crack](https://github.com/mr-abhishek-kumar-singh/sha256-crack): A Python-based SHA256 hash cracker for security testing.
-
----
-
-## Interests
-
-- Ethical hacking and red teaming methodologies
-- AI & LLM security assessment
-- Security automation and AI-driven security solutions
-- Open-source contributions in cybersecurity and automation
-- Gaming, sports and content creation
-- Book reading  
-- Music (Yes, I play guitar)
 
 ---
 
