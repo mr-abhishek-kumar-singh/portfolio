@@ -19,8 +19,8 @@ I'm a cybersecurity professional and automation engineer with a strong backgroun
 
 - Successfully performed penetration testing for **10+ clients** with different backgrounds including, but not limited to **EV Industry**, **FinTech**, **EdTech**, **Cloud Provider** etc.
 - Currently performing security analysis for the current organization ranging from web apps, mobile apps, cloud apps, APIs,  AI apps, **enhancing the current security posture**.
-- Built **security assessment tool** to further solidify the learned concepts and their implementations.
-- Completed multiple **security certifications** to establish credibility & expertise in ethical hacking and automation.  
+- Built **security assessment tools** to further solidify the learned concepts and their implementations.
+- Completed multiple **security certifications** to showcase y current skillset.  
 
 ---
 
