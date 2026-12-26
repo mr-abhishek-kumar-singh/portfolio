@@ -1,0 +1,46 @@
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.1875rem; --text-xl: 1.5625rem; --text-2xl: 2rem; --text-3xl: 2.5rem;
+  --text-section: clamp(2.375rem, 3.6vw + 0.9rem, 4.5rem); --text-lead: clamp(1.4375rem, 0.9vw + 1.1rem, 2rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  /* a storage tube lights at once and fades slowly: hover in is instant, hover out takes this long */
+  --dur-decay: 900ms;
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap: 168px;
+  --bar: 48px;
+  --z-base: 1; --z-raised: 10; --z-sticky: 200; --z-toast: 500;
+
+  /* one phosphor at many brightnesses */
+  --color-paper: oklch(12.5% 0.018 158); --color-paper-2: oklch(16.5% 0.024 157); --color-paper-3: oklch(21% 0.032 156);
+  --color-ink: oklch(92% 0.075 148); --color-ink-2: oklch(77% 0.095 149); --color-muted: oklch(64% 0.095 151); --color-dim: oklch(58.5% 0.092 152);
+  --color-line: oklch(52% 0.085 152); --color-rule: oklch(32% 0.055 154);
+  --color-accent: oklch(87% 0.26 145); --color-accent-ink: oklch(15% 0.03 158); --color-focus: oklch(97% 0.06 135);
+
+  --font-display: "Relief SingleLine", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Sometype Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --radius-card: 6px; --radius-key: 9px; --rule-hair: 1px;
+  --tracking-display: -0.012em;
+}
+
+/* 5 of 5 flags, or the `invert` command: the same tube with the beam reversed */
+[data-video="inverse"] {
+  --color-paper: oklch(86% 0.235 145); --color-paper-2: oklch(81% 0.225 145); --color-paper-3: oklch(76% 0.21 145);
+  --color-ink: oklch(16% 0.04 156); --color-ink-2: oklch(28% 0.065 154); --color-muted: oklch(36% 0.08 152); --color-dim: oklch(39% 0.09 151);
+  --color-line: oklch(45% 0.11 150); --color-rule: oklch(68% 0.18 146);
+  --color-accent: oklch(20% 0.06 155); --color-accent-ink: oklch(88% 0.22 145); --color-focus: oklch(12% 0.02 158);
+}
+
+/* on paper, and where the reader has chosen their own colours */
+@media print {
+  :root, [data-video="inverse"] {
+    color-scheme: light; --gutter: 0px;
+    --color-paper: Canvas; --color-paper-2: Canvas; --color-paper-3: gainsboro; --color-ink: CanvasText; --color-ink-2: CanvasText; --color-muted: dimgray; --color-dim: dimgray;
+    --color-line: gray; --color-rule: silver; --color-accent: CanvasText; --color-accent-ink: Canvas;
+  }
+}
+@media (forced-colors: active) {
+  :root, [data-video="inverse"] {
+    --color-paper: Canvas; --color-paper-2: Canvas; --color-paper-3: Canvas; --color-ink: CanvasText; --color-ink-2: CanvasText; --color-muted: CanvasText; --color-dim: CanvasText;
+    --color-line: CanvasText; --color-rule: GrayText; --color-accent: LinkText; --color-accent-ink: Canvas; --color-focus: LinkText;
+  }
+}

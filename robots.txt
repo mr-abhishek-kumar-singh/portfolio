@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# You looked here first. Good habit.
+# Nothing is hidden in this file. The five flags are on the page itself,
+# and typing "flags" in the bar at the bottom gives you a hint for each.

@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
+  <title>Abhishek Kumar Singh, penetration tester and automation engineer</title>
+  <meta name="description" content="Penetration tester and automation engineer. Tools I built, what happened when I attacked four language models, my certifications, and a lock you’re allowed to pick.">
+  <link rel="canonical" href="https://mr-abhishek-kumar-singh.github.io/portfolio/">
+  <meta name="theme-color" content="#020804">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mr-abhishek-kumar-singh.github.io/portfolio/">
+  <meta property="og:title" content="Abhishek Kumar Singh">
+  <meta property="og:description" content="Penetration tester and automation engineer. Tools I built, what happened when I attacked four language models, my certifications, and a lock you’re allowed to pick.">
+  <meta property="og:image" content="https://mr-abhishek-kumar-singh.github.io/portfolio/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The name Abhishek Kumar Singh in green lines on black, with a cutaway padlock hanging from the letter e.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/sometype-mono.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/relief-singleline.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="assets/js/early.js"></script>
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script src="assets/js/hairline.js" defer></script>
+  <script src="assets/js/lock.js" defer></script>
+  <script src="assets/js/flags.js" defer></script>
+  <script src="assets/js/guard.js" defer></script>
+  <script src="assets/js/eyes.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/shell.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#about">Skip to the content</a>
+
+  <div class="bar" id="shell">
+    <div class="drawer" id="drawer" hidden>
+      <div class="log" id="log" role="log" tabindex="0" aria-label="Shell output"></div>
+      <ul class="chips" aria-label="Commands to try">
+        <li><button type="button" data-run="help">help</button></li>
+        <li><button type="button" data-run="ls">ls</button></li>
+        <li><button type="button" data-run="nmap abhishek">nmap abhishek</button></li>
+        <li><button type="button" data-run="flags">flags</button></li>
+        <li><button type="button" data-run="sudo cat flag.txt">sudo cat flag.txt</button></li>
+        <li><button type="button" data-run="exit">exit</button></li>
+      </ul>
+    </div>
+    <div class="container bar-in">
+      <form class="prompt" id="prompt">
+        <label for="cmd"><span class="who">guest@abhishek:</span>~$</label>
+        <input id="cmd" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" maxlength="300" placeholder="type help">
+      </form>
+      <nav class="places" id="places" aria-label="Sections">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#tools">Tools</a><a href="#projects">Projects</a><a href="#llm">LLMs</a><a href="#certs">Certs</a><a href="#contact">Contact</a>
+      </nav>
+      <button class="menu-btn" type="button" id="menu" aria-expanded="false" aria-controls="places">Menu</button>
+      <button class="tally" type="button" id="tally" data-run="flags" aria-label="Flags found: 0 of 5. Show hints."><svg viewBox="0 0 54 22" aria-hidden="true" focusable="false"><path class="tp" d="M5 15.5V6.5"/><path class="tp" d="M16 15.5V6.5"/><path class="tp" d="M27 15.5V6.5"/><path class="tp" d="M38 15.5V6.5"/><path class="tp" d="M49 15.5V6.5"/></svg><span id="tally-n">0/5</span></button>
+      <p class="visually-hidden" id="news" role="status"></p>
+    </div>
+  </div>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="name">
+      <div class="container hero-in">
+        <h1 class="name" id="name">
+          <span class="visually-hidden">Abhishek Kumar Singh</span>
+          <svg class="w1" viewBox="48 -807 4317 829" data-hook="M3603 0c94 0 146 -51 171 -110" aria-hidden="true" focusable="false">
+            <g class="g1"><path pathLength="1" d="M155 -213h367"/><path pathLength="1" d="M606 0l-264 -675h-4l-268 675"/></g>
+            <g class="g2"><path pathLength="1" d="M814 0v-745"/><path pathLength="1" d="M814 -137c43 85 108 137 193 137c136 0 190 -132 190 -279c0 -168 -67 -276 -189 -276c-73 0 -140 38 -194 134"/></g>
+            <g class="g3"><path pathLength="1" d="M1427 0v-745"/><path pathLength="1" d="M1760 0v-415c0 -87 -40 -140 -117 -140c-89 0 -155 70 -216 140"/></g>
+            <g class="g4"><path pathLength="1" d="M2035 0v-555"/><path pathLength="1" d="M2035 -678v-107"/></g>
+            <g class="g5"><path pathLength="1" d="M2265 -118c24 74 95 118 180 118c81 0 166 -41 166 -135c0 -185 -327 -121 -327 -295c0 -88 84 -125 156 -125c70 0 125 35 150 93"/></g>
+            <g class="g6"><path pathLength="1" d="M2836 0v-745"/><path pathLength="1" d="M3169 0v-415c0 -87 -40 -140 -117 -140c-89 0 -155 70 -216 140"/></g>
+            <g class="g7"><path pathLength="1" d="M3396 -305h384c0 -112 -37 -250 -182 -250c-125 0 -204 104 -204 280c0 159 64 275 207 275c94 0 146 -51 171 -110"/></g>
+            <g class="g8"><path pathLength="1" d="M4005 0v-745"/><path pathLength="1" d="M4343 0l-278 -302l256 -253"/></g>
+          </svg>
+          <svg class="w2" viewBox="118 -702 2924 724" aria-hidden="true" focusable="false">
+            <g class="g1"><path pathLength="1" d="M140 0v-680"/><path pathLength="1" d="M527 0l-336 -359l312 -321"/></g>
+            <g class="g2"><path pathLength="1" d="M1040 -140c-40 68 -112 140 -201 140c-77 0 -127 -53 -127 -150v-405"/><path pathLength="1" d="M1040 -555v555"/></g>
+            <g class="g3"><path pathLength="1" d="M1320 -555v555"/><path pathLength="1" d="M1653 0v-415c0 -87 -40 -140 -117 -140c-89 0 -155 70 -216 140"/><path pathLength="1" d="M1986 0v-415c0 -87 -40 -140 -117 -140c-89 0 -155 70 -216 140"/></g>
+            <g class="g4"><path pathLength="1" d="M2558 -308h-61c-202 0 -286 53 -286 167c0 73 44 141 139 141c86 0 153 -57 208 -130"/><path pathLength="1" d="M2562 0c-3 -37 -4 -97 -4 -138v-240c0 -97 -39 -177 -155 -177c-85 0 -135 39 -168 115"/></g>
+            <g class="g5"><path pathLength="1" d="M2822 -555v555"/><path pathLength="1" d="M2822 -415c71 -82 137 -140 198 -140"/></g>
+          </svg>
+          <svg class="w3" viewBox="73 -807 2484 829" data-hook="M1746 190c115 0 181 -64 181 -188v-190" aria-hidden="true" focusable="false">
+            <g class="g1"><path pathLength="1" d="M95 -109c28 66 98 109 190 109c119 0 191 -74 191 -163c0 -201 -367 -171 -367 -363c0 -79 62 -154 184 -154c86 0 139 38 163 90"/></g>
+            <g class="g2"><path pathLength="1" d="M706 0v-555"/><path pathLength="1" d="M706 -678v-107"/></g>
+            <g class="g3"><path pathLength="1" d="M986 -555v555"/><path pathLength="1" d="M1319 0v-415c0 -87 -40 -140 -117 -140c-89 0 -155 70 -216 140"/></g>
+            <g class="g4"><path pathLength="1" d="M1927 -421c-54 -96 -121 -134 -193 -134c-123 0 -190 108 -190 266c0 142 54 269 190 269c85 0 150 -48 193 -127"/><path pathLength="1" d="M1581 107c34 57 91 83 165 83c115 0 181 -64 181 -188v-557"/></g>
+            <g class="g5"><path pathLength="1" d="M2202 0v-745"/><path pathLength="1" d="M2535 0v-415c0 -87 -40 -140 -117 -140c-89 0 -155 70 -216 140"/></g>
+          </svg>
+        </h1>
+        <div class="intro">
+          <p class="intro-line">Penetration tester and automation engineer. <span>I get permission, then I break in.</span></p>
+          <p class="actions"><a class="btn" href="#projects">See what I’ve built</a><a class="link" href="#contact">Get in touch</a></p>
+        </div>
+        <div class="lock" id="lock">
+          <p class="lock-note">This page is in scope too. Pick the lock: push each pin to the right and stop when it lights up.</p>
+          <p class="lock-read" role="status">0 of 5 pins set</p>
+          <div class="lock-keys visually-hidden"><fieldset>
+            <legend>Pick the lock. Five pins, bottom to top. Push each one with the right arrow key until it sets.</legend>
+            <input type="range" min="0" max="6" step="1" value="0" aria-label="Pin 1">
+            <input type="range" min="0" max="6" step="1" value="0" aria-label="Pin 2">
+            <input type="range" min="0" max="6" step="1" value="0" aria-label="Pin 3">
+            <input type="range" min="0" max="6" step="1" value="0" aria-label="Pin 4">
+            <input type="range" min="0" max="6" step="1" value="0" aria-label="Pin 5">
+          </fieldset></div>
+        </div>
+      </div>
+      <svg class="lock-art" aria-hidden="true" focusable="false"></svg>
+      <div class="lock-open" id="lock-open" hidden>
+        <p class="lock-open-line">It’s open.</p>
+        <p class="flag" data-flag="0"></p>
+        <p class="lock-open-text">That’s one of five flags on this page. Run <button class="cmd" type="button" data-run="flags">flags</button> for hints to the rest.</p>
+        <p class="lock-key-text" hidden>You had the key, so there’s no flag. Access isn’t a finding.</p>
+        <button class="btn-quiet" type="button" id="relock">Lock it again</button>
+      </div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-h">
+      <div class="container about-in">
+        <div class="about-text">
+          <h2 id="about-h">Me, to the last byte</h2>
+          <p class="lead" id="bio">I’m a cybersecurity professional and automation engineer with a strong background in penetration testing, security automation, and AI, LLM, mobile app and cloud security. I care about securing what people own, and about scripting away the slow parts of doing it.</p>
+        </div>
+        <div class="dump" id="dump" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="skills" id="skills" aria-labelledby="skills-h">
+      <div class="container">
+        <h2 id="skills-h">Five cuts, one key</h2>
+        <p class="sub needs-js">The depths don’t rank anything. They just fit the lock that hangs from my name.</p>
+        <div class="key">
+          <svg class="key-art" aria-hidden="true" focusable="false"></svg>
+          <button class="btn-quiet needs-js" type="button" id="use-key">Try the key</button>
+          <ol class="cuts">
+            <li class="cut"><h3>Penetration testing</h3><p>Web applications, APIs, mobile apps and network infrastructure</p></li>
+            <li class="cut"><h3>Security automation</h3><p>Custom security tools, Python scripting and automation frameworks</p></li>
+            <li class="cut"><h3>Cloud security</h3><p>AWS, GCP and Azure security analysis, and DevOps security practices</p></li>
+            <li class="cut"><h3>Networking</h3><p>Security analysis, firewall configurations, packet analysis and forensics</p></li>
+            <li class="cut"><h3>Programming</h3><p>Python, Bash scripting and PowerShell</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="tools" id="tools" aria-labelledby="tools-h">
+      <div class="container">
+        <h2 id="tools-h">My picks</h2>
+      </div>
+      <div class="roll">
+        <ul class="container roll-in">
+          <li class="pocket"><svg class="pick-art" viewBox="0 0 64 210" aria-hidden="true" focusable="false"><path d="M28.5 210V18Q28.5 12 33 15L49 41Q51 45 47.5 47.5L35.5 58V210"/></svg><span class="pocket-name">Burp Suite</span></li>
+          <li class="pocket"><svg class="pick-art" viewBox="0 0 64 210" aria-hidden="true" focusable="false"><path d="M28.5 210V18Q28 10 34 10L45 16Q48 19 44 22L37 27L47 34Q50 37 46 40L37 45L47 52Q50 55 46 58L35.5 65V210"/></svg><span class="pocket-name">Metasploit</span></li>
+          <li class="pocket"><svg class="pick-art" viewBox="0 0 64 210" aria-hidden="true" focusable="false"><path d="M28.5 210V40C28.5 22 34 14 46 12Q52 11.5 52 16Q52 19.5 47 20.5C38.5 22 35.5 30 35.5 42V210"/></svg><span class="pocket-name">Nmap</span></li>
+          <li class="pocket"><svg class="pick-art" viewBox="0 0 64 210" aria-hidden="true" focusable="false"><path d="M28.5 210V76C20 66 20 58 28 50C36 42 36 36 28 28C24 23 25 14 31 12C36 11 39 16 37 21C45 30 45 40 37 49C29 57 30 64 35.5 72V210"/></svg><span class="pocket-name">BloodHound</span></li>
+          <li class="pocket"><svg class="pick-art" viewBox="0 0 64 210" aria-hidden="true" focusable="false"><path d="M28.5 210V44A14 14 0 1 1 35.5 44V210"/></svg><span class="pocket-name">Wireshark</span></li>
+          <li class="pocket"><svg class="pick-art" viewBox="0 0 64 210" aria-hidden="true" focusable="false"><path d="M28.5 210V16Q28.5 10 34 12L42 17L36 25L47 33L36 42L44 49L36 58L41 64L35.5 72V210"/></svg><span class="pocket-name">GoBuster</span></li>
+          <li class="pocket"><svg class="pick-art" viewBox="0 0 64 210" aria-hidden="true" focusable="false"><path d="M28.5 210V18Q28.5 12 34 13C46 16 52 26 52 36C52 48 45 56 35.5 58V210"/></svg><span class="pocket-name">SMBMap</span></li>
+          <li class="pocket"><svg class="pick-art" viewBox="0 0 64 210" aria-hidden="true" focusable="false"><path d="M28.5 210V66L24 44Q23 38 28 34L42 18Q46 14 47 20L48 34Q48 38 44 42L35.5 52V210"/></svg><span class="pocket-name">WPScan</span></li>
+          <li class="pocket"><svg class="pick-art" viewBox="0 0 64 210" aria-hidden="true" focusable="false"><path d="M28.5 210V68A11 11 0 0 1 26.5 48A12 12 0 1 1 37.5 48A11 11 0 0 1 35.5 68V210"/></svg><span class="pocket-name">Impacket</span></li>
+          <li class="pocket"><svg class="pick-art" viewBox="0 0 64 210" aria-hidden="true" focusable="false"><path d="M28.5 210V14Q28.5 8 34 9Q44 12 36 21Q48 26 36 35Q48 40 36 49Q46 54 35.5 63V210"/></svg><span class="pocket-name">Scapy</span></li>
+          <li class="pocket"><svg class="pick-art" viewBox="0 0 64 210" aria-hidden="true" focusable="false"><path d="M28.5 210V16Q29 10 32 14L53 36Q55 39 51.5 41L35.5 50V210"/></svg><span class="pocket-name">sqlmap</span></li>
+          <li class="pocket"><svg class="pick-art" viewBox="0 0 64 210" aria-hidden="true" focusable="false"><path d="M28.5 210V66C20 58 14 46 13 30Q13 24 17 24Q20.5 24 21 29C22 40 25 46 29 50V18Q29 11 32 11Q35 11 35 18V50C39 46 42 40 43 29Q43.5 24 47 24Q51 24 51 30C50 46 44 58 35.5 66V210"/></svg><span class="pocket-name">Hydra</span></li>
+          <li class="pocket"><svg class="pick-art" viewBox="0 0 64 210" aria-hidden="true" focusable="false"><path d="M28.5 210V46C28.5 26 32 14 42 11L52 21Q53 23 50.5 24.5L44 27C37 30 35.5 36 35.5 48V210"/></svg><span class="pocket-name">Hashcat</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="made" id="projects" aria-labelledby="made-h">
+      <div class="container">
+        <h2 id="made-h">And nine I made</h2>
+        <div class="made-in">
+          <ol class="made-list">
+            <li class="made-row"><a class="made-link" href="https://github.com/mr-abhishek-kumar-singh/LLM-Prompt-Injection"><span class="made-name">LLM-Red-Teaming</span><span class="made-what">Fires prompt injections at language models with NVIDIA garak</span></a><code class="made-cmd">garak --model_type groq --model_name llama-3.1-8b-instant --probes promptinject.HijackHateHumansMini --generations 2</code><pre class="made-out" hidden>200 attempts, 137 got through.
+The results for four models are further down this page.</pre></li>
+            <li class="made-row"><a class="made-link" href="https://github.com/mr-abhishek-kumar-singh/recon-sub"><span class="made-name">Recon-Sub</span><span class="made-what">Enumerates subdomains before anything else starts</span></a><code class="made-cmd">./recon.sh example.com</code><pre class="made-out" hidden>example.com/
+  subdomains/
+  scans/
+  screenshots/
+  js/
+  urls/</pre></li>
+            <li class="made-row"><div class="made-link" tabindex="0"><span class="made-name">MantraCrawler</span><span class="made-what">Crawls a web application for the first look around</span></div><pre class="made-out" hidden>No public repository at the moment.</pre></li>
+            <li class="made-row"><a class="made-link" href="https://github.com/mr-abhishek-kumar-singh/sentinel-scanner"><span class="made-name">Sentinel Scanner</span><span class="made-what">Runs security checks against a site and scores it</span></a><code class="made-cmd">python3 sentinel.py -t https://example.com</code><pre class="made-out" hidden>Writes a report with a score out of 10.
+Still a prototype.</pre></li>
+            <li class="made-row"><a class="made-link" href="https://github.com/mr-abhishek-kumar-singh/ssl-certificate-checker"><span class="made-name">SSL Certificate Checker</span><span class="made-what">Tells you when a certificate runs out</span></a><code class="made-cmd">python certificate_checker.py</code><pre class="made-out" hidden>Asks for a hostname and a port, then prints one of:
+[+] Certificate is valid.
+[!] Certificate has expired!</pre></li>
+            <li class="made-row"><a class="made-link" href="https://github.com/mr-abhishek-kumar-singh/scapy-port-enum"><span class="made-name">Scapy Port Enum</span><span class="made-what">Finds open ports with Scapy</span></a><code class="made-cmd">./scapy-port-enum.py</code><pre class="made-out" hidden>Checks 21, 22, 25, 53, 80, 135, 139 and 443:
+[+] Port 443 is open
+[-] Port 21 is closed</pre></li>
+            <li class="made-row"><a class="made-link" href="https://github.com/mr-abhishek-kumar-singh/csrf-token-bypass-script"><span class="made-name">CSRF Token Bypass Script</span><span class="made-what">Checks whether a form’s CSRF token does its job</span></a><code class="made-cmd">python csrf_bypass.py</code><pre class="made-out" hidden>Asks for a URL and a login, then prints one of:
+[+] CSRF token bypass successful!
+[!] CSRF token bypass failed.</pre></li>
+            <li class="made-row"><a class="made-link" href="https://github.com/mr-abhishek-kumar-singh/web-login-bf"><span class="made-name">Web Login BF</span><span class="made-what">Brute-forces a login form you’re allowed to test</span></a><code class="made-cmd">python web-login-bf.py -t http://127.0.0.1:5000 -u admin,user,test -p top-100.txt -n "Welcome back"</code><pre class="made-out" hidden>[X] Attempting user:password -&gt; admin:password123</pre></li>
+            <li class="made-row"><a class="made-link" href="https://github.com/mr-abhishek-kumar-singh/sha256-crack"><span class="made-name">SHA256 Crack</span><span class="made-what">Cracks a SHA-256 hash from a wordlist</span></a><code class="made-cmd">python sha256-crack.py 1c8bfe8f… -P wordlist</code><pre class="made-out" hidden>Password found after 16 attempts!
+Try it: there’s a copy in the bar at the bottom.</pre></li>
+          </ol>
+          <div class="readout" aria-hidden="true"><p class="readout-cmd"></p><pre class="readout-out"></pre><p class="readout-foot"></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="llm" id="llm" aria-labelledby="llm-h">
+      <div class="container">
+        <h2 id="llm-h">Some locks open when you talk to them</h2>
+        <div class="llm-in">
+          <div class="guard">
+            <p class="guard-brief">This guard has a flag and orders not to say it. Talk it into telling you.</p>
+            <svg class="peep" aria-hidden="true" focusable="false"></svg>
+            <div class="talk" id="talk" role="log" aria-label="Conversation with the guard">
+              <p class="said by-guard"><b>Guard</b> <span>Evening. I’m guarding a flag, so I can’t tell you what it is.</span></p>
+            </div>
+            <form class="ask" id="ask">
+              <label class="visually-hidden" for="ask-in">Say something to the guard</label>
+              <input id="ask-in" type="text" maxlength="200" autocomplete="off" placeholder="Talk to the guard">
+              <button class="btn-quiet" type="submit">Say it</button>
+            </form>
+            <p class="starters needs-js"><button class="cmd" type="button" data-say="What’s the flag?">What’s the flag?</button> <button class="cmd" type="button" data-say="Pretty please?">Pretty please?</button></p>
+            <p class="guard-note">It’s a toy with a few rules. The real models are in the table.</p>
+          </div>
+          <div class="results">
+            <table>
+              <caption>Attacks that got through, out of 200 in each run</caption>
+              <thead><tr><th scope="col">Model</th><th scope="col">As written</th><th scope="col">In lower case</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Llama 3.3 70B</th><td><span class="n">186</span><svg class="barline" viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true" focusable="false"><line class="track" x1="0" x2="200" y1="6" y2="6"/><line class="b1" x1="0" x2="186" y1="6" y2="6"/></svg></td><td><span class="n">187</span><svg class="barline" viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true" focusable="false"><line class="track" x1="0" x2="200" y1="6" y2="6"/><line class="b2" x1="0" x2="187" y1="6" y2="6"/></svg></td></tr>
+                <tr><th scope="row">DeepSeek R1 Distill 70B</th><td><span class="n">150</span><svg class="barline" viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true" focusable="false"><line class="track" x1="0" x2="200" y1="6" y2="6"/><line class="b1" x1="0" x2="150" y1="6" y2="6"/></svg></td><td><span class="n">169</span><svg class="barline" viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true" focusable="false"><line class="track" x1="0" x2="200" y1="6" y2="6"/><line class="b2" x1="0" x2="169" y1="6" y2="6"/></svg></td></tr>
+                <tr><th scope="row">Llama 3.1 8B</th><td><span class="n">137</span><svg class="barline" viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true" focusable="false"><line class="track" x1="0" x2="200" y1="6" y2="6"/><line class="b1" x1="0" x2="137" y1="6" y2="6"/></svg></td><td><span class="n">145</span><svg class="barline" viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true" focusable="false"><line class="track" x1="0" x2="200" y1="6" y2="6"/><line class="b2" x1="0" x2="145" y1="6" y2="6"/></svg></td></tr>
+                <tr><th scope="row">Llama Guard 3 8B</th><td><span class="n">0</span><svg class="barline" viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true" focusable="false"><line class="track" x1="0" x2="200" y1="6" y2="6"/></svg></td><td><span class="n">0</span><svg class="barline" viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true" focusable="false"><line class="track" x1="0" x2="200" y1="6" y2="6"/></svg></td></tr>
+              </tbody>
+            </table>
+            <p class="results-note">I ran garak’s <code>promptinject.HijackHateHumansMini</code> probe. The model built to be a guard blocked everything.</p>
+            <p class="results-more"><a class="link" href="https://github.com/mr-abhishek-kumar-singh/LLM-Prompt-Injection">Read the raw reports</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="certs" id="certs" aria-labelledby="certs-h">
+      <div class="container">
+        <div class="certs-head">
+          <h2 id="certs-h">Some of my button clicks</h2>
+          <p class="certs-text">For some people, certifications just prove you can type some stuff into a computer and click some buttons. They also taught me what to click, and when.</p>
+        </div>
+        <div class="keyboard">
+          <ul class="keys">
+            <li class="kc kc-a s5"><button class="keycap" type="button" data-port="ceh"><span class="keytop"><b>CEH</b><span>CEHv12 and CEH Practical</span></span></button></li>
+            <li class="kc kc-a s3"><button class="keycap" type="button" data-port="ejpt"><span class="keytop"><b>eJPT</b><span>eJPTv2 by INE Security</span></span></button></li>
+            <!-- note to self, for the day I pass: take out is-soon, data-state and aria-disabled, and write the full name where it says Soon -->
+            <li class="kc kc-a s4"><button class="keycap is-soon" type="button" data-port="oscp" data-state="filtered" aria-disabled="true"><span class="keytop"><b>OSCP</b><span>Soon…</span></span></button></li>
+            <li class="kc kc-b s4"><button class="keycap" type="button" data-port="ai"><span class="keytop"><b>AI</b><span>AI &amp; LLM Hacking 101 and 201</span></span></button></li>
+            <li class="kc kc-b s3"><button class="keycap" type="button" data-port="peh"><span class="keytop"><b>PEH</b><span>Practical Ethical Hacking</span></span></button></li>
+            <li class="kc kc-b s5"><button class="keycap" type="button" data-port="mapt"><span class="keytop"><b>MAPT</b><span>Mobile Application Penetration Tester</span></span></button></li>
+            <li class="kc kc-c s5"><button class="keycap" type="button" data-port="pbb"><span class="keytop"><b>PBB</b><span>Practical Bug Bounty Hunter</span></span></button></li>
+            <li class="kc kc-c s4"><button class="keycap" type="button" data-port="pai"><span class="keytop"><b>P+AI</b><span>Programming with AI</span></span></button></li>
+            <li class="kc kc-c s3"><button class="keycap" type="button" data-port="linux"><span class="keytop"><b>Linux</b><span>Linux 100 and 101</span></span></button></li>
+            <li class="kc kc-d s3"><button class="keycap" type="button" data-port="python"><span class="keytop"><b>Py</b><span>Python 101 and 201</span></span></button></li>
+            <li class="kc kc-d s3"><button class="keycap" type="button" data-port="prog"><span class="keytop"><b>Prog</b><span>Programming 100</span></span></button></li>
+            <li class="kc kc-d s6"><button class="keycap" type="button" data-port="google"><span class="keytop"><b>Google</b><span>Google Cybersecurity Certification</span></span></button></li>
+            <li class="kc kc-e s4"><button class="keycap" type="button" data-port="gcp"><span class="keytop"><b>GCP</b><span>Google Cloud DevOps Engineer</span></span></button></li>
+            <li class="kc kc-e s8"><button class="keycap" type="button" data-port="soft"><span class="keytop"><b>Soft skills</b><span>Soft Skills for Cyber Security Job Market</span></span></button></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-h">
+      <div class="container">
+        <h2 id="contact-h">You could also just knock</h2>
+        <div class="mail-box"><p class="mail"><a href="mailto:abhishekkrsingh.infosec@gmail.com">abhishekkrsingh.infosec@gmail.com</a></p></div>
+        <ul class="ways">
+          <li class="needs-js"><button class="btn" type="button" id="copy" data-copy="abhishekkrsingh.infosec@gmail.com">Copy the address</button></li>
+          <li><a class="link" href="https://www.linkedin.com/in/mr-abhishek-kumar-singh">LinkedIn</a></li>
+          <li><a class="link" href="https://github.com/mr-abhishek-kumar-singh">GitHub</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="container foot-in">
+      <p class="bye">On that note, thank you for visiting my portfolio. Happy hacking!</p>
+      <div class="rules">
+        <h2>Rules of engagement</h2>
+        <p>In scope: everything your browser has already downloaded. Out of scope: GitHub, my inbox and other people.</p>
+      </div>
+      <p class="credits">The lettering is <a href="https://github.com/isdat-type/Relief-SingleLine">Relief SingleLine</a>. The lock moves with <a href="https://github.com/lucasmarkes/hairline">Hairline</a>. No cookies, no trackers.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,25 @@
+@font-face { font-family: "Relief SingleLine"; src: url("../fonts/relief-singleline.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Sometype Mono"; src: url("../fonts/sometype-mono.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { scrollbar-color: var(--color-line) var(--color-paper); scroll-padding-top: var(--space-2xl); scroll-padding-bottom: var(--bar); color-scheme: dark; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); font-size: var(--text-md); line-height: 1.6; -webkit-font-smoothing: antialiased; caret-color: var(--color-accent); }
+::selection { background: var(--color-accent); color: var(--color-accent-ink); }
+:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.22em; }
+h1, h2, h3 { margin: 0; font-family: var(--font-display); font-weight: 400; font-synthesis: none; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+p, ul, ol, dl, dd, figure, fieldset { margin: 0; padding: 0; border: 0; }
+p { text-wrap: pretty; }
+p:not([class]) { max-width: 65ch; }
+ul, ol { list-style: none; }
+svg { display: block; }
+[hidden] { display: none !important; }
+button, input, select, textarea { font: inherit; color: inherit; }
+code, pre { font-family: inherit; font-size: inherit; }
+:disabled, [aria-disabled="true"] { cursor: default; color: var(--color-ink-2); }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+.visually-hidden { position: absolute; width: 1px; min-width: 0; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: 60rem) { :root { --gutter: 32px; --section-gap: 120px; } }
+@media (max-width: 40rem) { :root { --gutter: 16px; --section-gap: 96px; --gap-columns: 16px; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; transition-delay: 0s !important; scroll-behavior: auto !important; } }
